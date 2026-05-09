@@ -1,0 +1,204 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 416cbde71900916449670863b1495ef9, type: 3}
+  m_Name: AllFacts
+  m_EditorClassIdentifier: Assembly-CSharp::AllFacts
+  allFacts:
+  - factText: '"Haraka haraka haina baraka" is a Swahili proverb meaning "Haste makes
+      waste" implying that rushing leads to mistakes '
+    questionText: 'What is the core warning of the proverb "Haraka haraka haina baraka"? '
+    answers:
+    - ' Speed is the key to success'
+    - Haste leads to nothing good
+    - Stones are easy to move if you run
+    - Always travel at night
+    correctIndex: 1
+  - factText: "This Tanzanian proverb, \u201Csticks in a bundle are unbreakable\u201D
+      simply means unity is strength. One stick breaks easily, but a bundle is unbreakable. "
+    questionText: "What is the core lesson in the Tanzanian proverb, \u201Csticks
+      in a bundle are unbreakable\"? "
+    answers:
+    - ' Sticks in Africa are made of stronger wood'
+    - 'A stick soaked in water is unbreakable '
+    - Collective unity provides strength
+    - Unity is as feeble like a stick
+    correctIndex: 2
+  - factText: ' "Do not look where you fell, but where you slipped" is an Ethiopian
+      proverb advising people to analyze the root cause of a failure rather than
+      focusing on the failure itself.'
+    questionText: 'What does "looking where you slipped" imply? '
+    answers:
+    - Watching your steps
+    - Checking for lost slippers
+    - Finding a better place to slip
+    - Analyzing the root cause of a mistake
+    correctIndex: 3
+  - factText: '"Until the lion learns to write, every story will glorify the hunter"
+      is a Pan-African proverb about the power of perspective and reclaiming your
+      narrative.'
+    questionText: '"Until the lion learns to write, every story will glorify____"'
+    answers:
+    - 'The lioness '
+    - God
+    - 'The hunter '
+    - The prey
+    correctIndex: 2
+  - factText: Lamu Old Town is a UNESCO World Heritage site in Kenya where donkeys
+      are the primary transport. It is also one of the oldest Swahili settlements.
+    questionText: 'What is the primary mode of transport in Lamu Old Town? '
+    answers:
+    - Motorbikes
+    - Camels
+    - Horses
+    - Donkeys
+    correctIndex: 3
+  - factText: The Maasai are semi-nomadic people of southern Kenya known for their
+      distinct traditions, including the "adumu" jumping dance
+    questionText: ' The Maasai are semi-nomadic people of _______ known for their
+      distinct traditions '
+    answers:
+    - Southern Kenya
+    - Southern Uganda
+    - Western Tanzania
+    - Eastern Tanzania
+    correctIndex: 0
+  - factText: ' Imigongo is a traditional Rwandan art using cow dung and ash to create
+      geometric patterns. '
+    questionText: 'What unusual material is used to create the patterns in Imigongo
+      art? '
+    answers:
+    - ' Volcanic clay'
+    - Crushed snail shells
+    - Cow dung mixed with ash
+    - ' Dried river mud'
+    correctIndex: 2
+  - factText: Umuganda is a Rwandan monthly national community service day for cleaning
+      and infrastructure. It is held on the last Saturday of every month
+    questionText: 'When does the nationwide community service "Umuganda" take place? '
+    answers:
+    - The first Monday of every month.
+    - The first Saturday of every month
+    - The last Friday of the month
+    - 'The last Saturday of every month '
+    correctIndex: 3
+  - factText: The Sudd is one of the largest freshwater wetlands in the world, covering
+      vast areas of South Sudan.
+    questionText: What type of ecosystem is "The Sudd" in South Sudan?
+    answers:
+    - High-altitude mountain range
+    - Massive freshwater wetland
+    - 'Arid sand desert '
+    - 'Tropical rainforest canopy '
+    correctIndex: 1
+  - factText: For the Dinka, cattle are central to marriage, status, and spiritual
+      life
+    questionText: 'For the Dinka, _____ are central to marriage, status, and spiritual
+      life? '
+    answers:
+    - Gold
+    - Sheep
+    - Cattle
+    - Fishes
+    correctIndex: 2
+  - factText: Khartoum (the capital city of Sudan) is found at the meeting place
+      of the Blue and White Nile rivers
+    questionText: Which two major rivers meet at Khartoum?
+    answers:
+    - 'The Niger and the Congo '
+    - The Zambezi and the Limpopo
+    - The Orange River and the Vaal
+    - 'The Blue Nile and the White Nile '
+    correctIndex: 3
+  - factText: "Sudan contains more pyramids than Egypt, specifically in the Mero\xEB
+      region where the Kingdom of Kush built them over 2000 years ago"
+    questionText: 'In which Sudanese region are the pyramids of the Kingdom of Kush
+      located? '
+    answers:
+    - Omdurman
+    - Darfur
+    - "Mero\xEB"
+    - Port Sudan
+    correctIndex: 2
+  - factText: 'Gabay is a complex  Somali oral poetry tradition used to resolve conflicts
+      and record history. '
+    questionText: The complex Somali oral poetry tradition used to resolve conflicts
+      and record history is known as?
+    answers:
+    - Gabay
+    - Hordhac
+    - Qore
+    - Sharbeeb
+    correctIndex: 0
+  - factText: Camels are the primary source of wealth and prestige in Somali society
+    questionText: 'Which animal is considered the primary source of social prestige
+      and wealth in Somalia? '
+    answers:
+    - The Lion
+    - The Leopard
+    - The Camel
+    - The Elephant
+    correctIndex: 2
+  - factText: "The Ge\u2019ez script is an ancient Ethiopian writing system. It is
+      one of the world's oldest writing systems, used for Amharic and Tigrinya."
+    questionText: 'Which ancient writing system is still used in Ethiopia for languages
+      like Amharic? '
+    answers:
+    - 'Hieroglyphics '
+    - "Ge\u2019ez"
+    - Cuneiform
+    - Phoenician
+    correctIndex: 1
+  - factText: The Ethiopian coffee ceremony is a core a multi-hour social ritual
+      involving roasting and brewing coffee for the community
+    questionText: 'What is the main purpose of the Ethiopian coffee ceremony? '
+    answers:
+    - Waking up early for work
+    - Social ritual and community interaction
+    - Sales of coffee to tourists
+    - Celebrating the harvest of tea
+    correctIndex: 1
+  - factText: The Buganda Kingdom of Uganda is one of Africa's most enduring monarchies,
+      led by a cultural leader called the Kabaka
+    questionText: 'What is the title given to the monarch of the Buganda Kingdom? '
+    answers:
+    - The Sultan
+    - The Emperor
+    - The Kabaka
+    - The Chief
+    correctIndex: 2
+  - factText: Bark cloth is an ancient textile made from the mutuba tree, used in
+      Ugandan ceremonies
+    questionText: From which tree is Ugandan bark cloth traditionally made?
+    answers:
+    - The Mutuba tree
+    - 'The Baobab tree '
+    - The Acacia tree
+    - The Eucalyptus tree
+    correctIndex: 0
+  - factText: Stone Town is a coastal Swahili city known for carved wooden doors
+    questionText: 'What architectural feature is Stone Town particularly famous for? '
+    answers:
+    - Glass skyscrapers
+    - Thatched roofs
+    - Marble statues
+    - 'Carved wooden doors '
+    correctIndex: 3
+  - factText: Taarab music of Tanzania is a musical style blending African, Arab,
+      and Indian sounds, focused on poetry.
+    questionText: Which musical genre blends African rhythms with Arab and Indian
+      melodies in Tanzania?
+    answers:
+    - Rae
+    - Khaleeji
+    - Taarab
+    - Dabke
+    correctIndex: 2
